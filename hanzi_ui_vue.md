@@ -1,5 +1,5 @@
-* https://github.com/aws-amplify/amplify-js/issues/6756
-* https://github.com/aws-amplify/amplify-cli/issues/5148
+* https://github.com/aws-amplify/amplify-js/issues/6756  => https://aws.amazon.com/blogs/mobile/amplify-javascript-releases-support-for-vue-3/
+* https://github.com/aws-amplify/amplify-cli/issues/5148 => closed
 * https://www.oauth.com
 * https://developer.okta.com/blog/2018/07/03/deploy-vue-app-aws
 
